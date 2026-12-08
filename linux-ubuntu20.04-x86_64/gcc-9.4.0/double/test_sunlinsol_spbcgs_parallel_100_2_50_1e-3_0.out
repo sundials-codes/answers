@@ -15,7 +15,6 @@ SPBCGS linear solver test:
     PASSED test -- SUNLinSolSetZeroGuess 
     PASSED test -- SUNLinSolSetZeroGuess 
     PASSED test -- SUNLinSolInitialize 
-    PASSED test -- SUNLinSolSpace, lenrw = 3600, leniw = 72
 SUCCESS: SUNLinSol_SPBCGS module passed all initialization tests
 
     PASSED test -- SUNLinSolSetup 

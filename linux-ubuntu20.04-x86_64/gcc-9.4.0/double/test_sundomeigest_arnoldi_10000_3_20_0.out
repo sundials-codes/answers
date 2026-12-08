@@ -6,7 +6,6 @@ DomEig module test:
   Timing output flag = 0
 
     PASSED test -- SUNDomEigEstimator_SetATimes 
-    PASSED test -- SUNDomEigEstimator_SetMaxIters 
     PASSED test -- SUNDomEigEstimator_SetNumPreprocessIters 
     PASSED test -- SUNDomEigEstimator_SetRelTol 
     PASSED test -- SUNDomEigEstimator_SetInitialGuess 
@@ -22,9 +21,13 @@ DomEig module test:
 Arnoldi Iteration SUNDomEigEstimator:
 Krylov dimension         = 3
 Num. preprocessing iters = 20
+Warmup to tol            = ON
+Tolerance for warmup     = 0.01
 Num. iters               = 11
 Num. ATimes calls        = 11
-
+Num. RHS evals           = 0
+Dominant eig lambdaR     = -978753.985074886
+Dominant eig lambdaI     = 0
     --------------------------------------------
     PASSED test -- SUNDomEigEstimator_Write 
 SUCCESS: SUNDomEigEstimator_Arnoldi module passed all initialization tests

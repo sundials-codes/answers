@@ -26,7 +26,9 @@ Relative tolerance       = 0.01
 Residual                 = 5.14136030597729
 Num. iters               = 102
 Num. ATimes calls        = 102
-
+Num. RHS evals           = 0
+Dominant eig lambdaR     = -99516.8715676826
+Dominant eig lambdaI     = 0
     --------------------------------------------
     PASSED test -- SUNDomEigEstimator_Write 
 SUCCESS: SUNDomEigEstimator_Power module passed all initialization tests

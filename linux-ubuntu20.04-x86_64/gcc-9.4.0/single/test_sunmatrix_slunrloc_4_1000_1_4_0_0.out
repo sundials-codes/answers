@@ -1,0 +1,11 @@
+    PASSED test -- SUNMatGetID 
+    PASSED test -- SUNMatClone 
+    PASSED test -- SUNMatCopy 
+    PASSED test -- SUNMatZero 
+    PASSED test -- SUNMatScaleAdd case 1 
+    PASSED test -- SUNMatScaleAdd case 2 
+    PASSED test -- SUNMatScaleAddI 
+    PASSED test -- SUNMatMatvecSetup
+    PASSED test -- SUNMatMatvec 
+SUCCESS: SUNMatrix_SLUNRloc passed all tests.
+

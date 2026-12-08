@@ -15,7 +15,6 @@ SPTFQMR linear solver test:
     PASSED test -- SUNLinSolSetZeroGuess 
     PASSED test -- SUNLinSolSetZeroGuess 
     PASSED test -- SUNLinSolInitialize 
-    PASSED test -- SUNLinSolSpace, lenrw = 4400, leniw = 88
 SUCCESS: SUNLinSol_SPTFQMR module passed all initialization tests
 
     PASSED test -- SUNLinSolSetup 

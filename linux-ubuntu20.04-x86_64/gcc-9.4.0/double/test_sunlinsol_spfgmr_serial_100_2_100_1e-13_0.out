@@ -14,7 +14,6 @@ SPFGMR linear solver test:
     PASSED test -- SUNLinSolSetZeroGuess 
     PASSED test -- SUNLinSolSetZeroGuess 
     PASSED test -- SUNLinSolInitialize 
-    PASSED test -- SUNLinSolSpace, lenrw = 30902, leniw = 204
 SUCCESS: SUNLinSol_SPFGMR module passed all initialization tests
 
     PASSED test -- SUNLinSolSetup 
