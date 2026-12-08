@@ -11,7 +11,6 @@ Sparse matrix test: size 6000 by 350, type = 0
     PASSED test -- SUNMatScaleAdd2 check 3 
     PASSED test -- SUNMatMatvec 
     PASSED test -- SUNMatHermitianTransposeVec 
-    PASSED test -- SUNMatSpace lenrw=5996 leniw=6356
     PASSED test -- SUNSparseMatrixToCSR
 SUCCESS: SUNMatrix module passed all tests 
  

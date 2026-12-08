@@ -1,3 +1,4 @@
+[ERROR][rank 0][/__w/sundials/sundials/src/sunnonlinsol/newton/sunnonlinsol_newton.c:226][sunNonlinSolInitialize_Newton] Newton nonlinear solver requires system, convergence test, and linear solve functions
 Solution:
 y1 = 0.779412
 y2 = 0.496611

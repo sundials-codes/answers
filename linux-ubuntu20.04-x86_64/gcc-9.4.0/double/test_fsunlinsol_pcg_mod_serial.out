@@ -5,7 +5,6 @@
      PASSED test -- FSUNLinSolSetPreconditioner 
      PASSED test -- FSUNLinSolSetScalingVectors 
      PASSED test -- FSUNLinSolInitialize 
-     PASSED test -- FSUNLinSolSpace, lenrw = 401 leniw = 8
  SUCCESS: FSUNLinSol_PCG module, initialization tests passed
  
      PASSED test -- FSUNLinSolSetup 
@@ -27,7 +26,7 @@
      PASSED test -- FSUNLinSolSetup 
      PASSED test -- FSUNLinSolSolve
      PASSED test -- FSUNLinSolLastFlag (0)
-     PASSED test -- FSUNLinSolNumIters (189)
+     PASSED test -- FSUNLinSolNumIters (223)
      PASSED test -- FSUNLinSolResNorm 
      PASSED test -- FSUNLinSolResid 
  SUCCESS: FSUNLinSol_PCG module, problem 3, all tests passed
