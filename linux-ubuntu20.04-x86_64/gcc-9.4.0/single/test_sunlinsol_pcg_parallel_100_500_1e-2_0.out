@@ -14,7 +14,6 @@ PCG linear solver test:
     PASSED test -- SUNLinSolSetZeroGuess 
     PASSED test -- SUNLinSolSetZeroGuess 
     PASSED test -- SUNLinSolInitialize 
-    PASSED test -- SUNLinSolSpace, lenrw = 1601, leniw = 36
 SUCCESS: SUNLinSol_PCG module passed all initialization tests
 
     PASSED test -- SUNLinSolSetup 

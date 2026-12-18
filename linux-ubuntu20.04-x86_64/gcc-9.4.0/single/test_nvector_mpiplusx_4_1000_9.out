@@ -10,574 +10,574 @@ PASSED test -- N_VGetCommunicator
 Testing standard vector operations:
 
 PASSED test -- N_VConst 
-N_VConst Time:  3.265000000002294e-06
+N_VConst Time:  2.704000000020024e-06
 
 PASSED test -- N_VLinearSum Case 1a 
-N_VLinearSum Time:  1.143700000000303e-05
+N_VLinearSum Time:  8.443000000024625e-06
 
 PASSED test -- N_VLinearSum Case 1b 
-N_VLinearSum Time:  4.717999999986899e-06
+N_VLinearSum Time:  2.864000000046829e-06
 
 PASSED test -- N_VLinearSum Case 1c 
-N_VLinearSum Time Time:  4.847000000002266e-06
+N_VLinearSum Time Time:  2.903999999914753e-06
 
 PASSED test -- N_VLinearSum Case 2a 
-N_VLinearSum Time:  4.016000000023334e-06
+N_VLinearSum Time:  2.784000000088938e-06
 
 PASSED test -- N_VLinearSum Case 2b 
-N_VLinearSum Time:  3.656000000018533e-06
+N_VLinearSum Time:  2.924999999986966e-06
 
 PASSED test -- N_VLinearSum Case 2c 
-N_VLinearSum Time:  4.866999999991739e-06
+N_VLinearSum Time:  2.903999999914753e-06
 
 PASSED test -- N_VLinearSum Case 3 
-N_VLinearSum Time:  4.637000000001779e-06
+N_VLinearSum Time:  2.823999999956861e-06
 
 PASSED test -- N_VLinearSum Case 4a 
-N_VLinearSum Time:  4.627000000007042e-06
+N_VLinearSum Time:  2.804000000078410e-06
 
 PASSED test -- N_VLinearSum Case 4b 
-N_VLinearSum Time:  4.545999999994166e-06
+N_VLinearSum Time:  2.814000000017636e-06
 
 PASSED test -- N_VLinearSum Case 5a 
-N_VLinearSum Time:  5.308000000009416e-06
+N_VLinearSum Time:  3.124999999992717e-06
 
 PASSED test -- N_VLinearSum Case 5b 
-N_VLinearSum Time:  4.797000000000828e-06
+N_VLinearSum Time:  3.085000000013771e-06
 
 PASSED test -- N_VLinearSum Case 6a 
-N_VLinearSum Time Time:  5.057999999974472e-06
+N_VLinearSum Time Time:  2.963999999994194e-06
 
 PASSED test -- N_VLinearSum Case 6b 
-N_VLinearSum Time:  5.077999999991700e-06
+N_VLinearSum Time:  2.933999999954473e-06
 
 PASSED test -- N_VLinearSum Case 7 
-N_VLinearSum Time:  4.987999999983561e-06
+N_VLinearSum Time:  2.953999999943946e-06
 
 PASSED test -- N_VLinearSum Case 8 
-N_VLinearSum Time:  5.086999999986963e-06
+N_VLinearSum Time:  2.963999999994194e-06
 
 PASSED test -- N_VLinearSum Case 9 
-N_VLinearSum Time:  5.458000000013730e-06
+N_VLinearSum Time:  3.073999999991806e-06
 
 PASSED test -- N_VProd 
-N_VProd Time:  8.272000000003610e-06
+N_VProd Time:  5.719000000015129e-06
 
 PASSED test -- N_VDiv 
-N_VDiv Time:  2.028000000001140e-05
+N_VDiv Time:  1.610399999996126e-05
 
 PASSED test -- N_VScale Case 1 
-N_VScale Time:  3.481199999999518e-05
+N_VScale Time:  2.280499999995911e-05
 
 PASSED test -- N_VScale Case 2 
-N_VScale Time:  3.606000000017096e-06
+N_VScale Time:  2.292999999986556e-06
 
 PASSED test -- N_VScale Case 3 
-N_VScale Time:  4.056000000002280e-06
+N_VScale Time:  2.334000000048242e-06
 
 PASSED test -- N_VScale Case 4 
-N_VScale Time:  3.915999999992703e-06
+N_VScale Time:  2.414000000006133e-06
 
 PASSED test -- N_VAbs 
-N_VAbs Time:  3.825700000001375e-05
+N_VAbs Time:  2.594900000008060e-05
 
 PASSED test -- N_VInv 
-N_VInv Time:  1.670499999997799e-05
+N_VInv Time:  1.097699999996760e-05
 
 PASSED test -- N_VAddConst 
-N_VAddConst Time:  7.711999999993058e-06
+N_VAddConst Time:  3.985999999955858e-06
 
 PASSED test -- N_VDotProd 
-N_VDotProd Time:  1.806647999999994e-03
+N_VDotProd Time:  9.105289999999933e-04
 
 PASSED test -- N_VMaxNorm Case 1
-N_VMaxNorm Time:  9.293979999999979e-04
+N_VMaxNorm Time:  1.186380000000042e-04
 
 PASSED test -- N_VMaxNorm Case 2
-N_VMaxNorm Time:  6.380599999999959e-05
+N_VMaxNorm Time:  5.579300000002618e-05
 
 PASSED test -- N_VWrmsNorm 
-N_VWrmsNorm Time:  1.023039999999975e-04
+N_VWrmsNorm Time:  9.761699999999429e-05
 
 PASSED test -- N_VWrmsNormMask 
-N_VWrmsNormMask Time:  6.181300000002166e-05
+N_VWrmsNormMask Time:  1.043370000000099e-04
 
 PASSED test -- N_VMin 
-N_VMin Time:  4.871400000000525e-05
+N_VMin Time:  8.240400000003589e-05
 
 PASSED test -- N_VMin 
-N_VMin Time:  4.835300000000098e-05
+N_VMin Time:  5.150799999997790e-05
 
 PASSED test -- N_VWL2Norm 
-N_VWL2Norm Time:  5.630499999997873e-05
+N_VWL2Norm Time:  6.515799999995409e-05
 
 PASSED test -- N_VL1Norm 
-N_VL1Norm Time:  6.289400000000778e-05
+N_VL1Norm Time:  9.234899999999158e-05
 
 PASSED test -- N_VCompare 
-N_VCompare Time:  6.600900000000576e-05
+N_VCompare Time:  3.212799999996463e-05
 
 PASSED test -- N_VInvTest Case 1 
-N_VInvTest Time:  1.519889999999913e-04
+N_VInvTest Time:  8.498800000000806e-05
 
 PASSED test -- N_VInvTest Case 2 
-N_VInvTest Time:  3.280999999999423e-05
+N_VInvTest Time:  3.033499999993694e-05
 
 PASSED test -- N_VConstrMask Case 1 
-N_VConstrMask Time:  8.372599999997843e-05
+N_VConstrMask Time:  7.285899999998069e-05
 
 PASSED test -- N_VConstrMask Case 2 
-N_VConstrMask Time:  4.141299999999015e-05
+N_VConstrMask Time:  3.438199999994396e-05
 
 PASSED test -- N_VMinQuotient Case 1 
-N_VMinQuotient Time:  7.413200000000453e-05
+N_VMinQuotient Time:  6.466699999996273e-05
 
 PASSED test -- N_VMinQuotient Case 2 
-N_VMinQuotient Time:  3.300999999999998e-05
+N_VMinQuotient Time:  3.174800000005362e-05
 
 
 Testing fused and vector array operations (disabled):
 
 PASSED test -- N_VLinearCombination Case 1a 
-N_VLinearCombination Time:  3.545400000001808e-05
+N_VLinearCombination Time:  5.130700000000044e-05
 
 PASSED test -- N_VLinearCombination Case 1b 
-N_VLinearCombination Time:  4.267000000002241e-06
+N_VLinearCombination Time:  3.694999999970250e-06
 
 PASSED test -- N_VLinearCombination Case 2a 
-N_VLinearCombination Time:  8.712999999993531e-06
+N_VLinearCombination Time:  6.380000000083541e-06
 
 PASSED test -- N_VLinearCombination Case 2b 
-N_VLinearCombination Time:  2.839299999998768e-05
+N_VLinearCombination Time:  7.230999999996435e-06
 
 PASSED test -- N_VLinearCombination Case 3a 
-N_VLinearCombination Time:  3.017499999999340e-05
+N_VLinearCombination Time:  9.244000000019348e-06
 
 PASSED test -- N_VLinearCombination Case 3b 
-N_VLinearCombination Time:  1.027600000000350e-05
+N_VLinearCombination Time:  9.014000000084899e-06
 
 PASSED test -- N_VLinearCombination Case 3c 
-N_VLinearCombination Time:  1.129699999999345e-05
+N_VLinearCombination Time:  9.374000000006433e-06
 
 PASSED test -- N_VScaleAddMulti Case 1a 
-N_VScaleAddMulti Time:  1.897900000000230e-05
+N_VScaleAddMulti Time:  1.517300000009048e-05
 
 PASSED test -- N_VScaleAddMulti Case 1b 
-N_VScaleAddMulti Time:  3.925900000001370e-05
+N_VScaleAddMulti Time:  4.245999999930028e-06
 
 PASSED test -- N_VScaleAddMulti Case 2a 
-N_VScaleAddMulti Time:  1.262899999998623e-05
+N_VScaleAddMulti Time:  9.884999999987265e-06
 
 PASSED test -- N_VScaleAddMulti Case 2b 
-N_VScaleAddMulti Time:  2.497799999998107e-05
+N_VScaleAddMulti Time:  1.026599999998101e-05
 
 PASSED test -- N_VDotProdMulti Case 1 
-N_VDotProdMulti Time:  2.436699999999736e-05
+N_VDotProdMulti Time:  1.932900000001236e-05
 
 PASSED test -- N_VDotProdMulti Case 2 
-N_VDotProdMulti Time:  5.057599999999662e-05
+N_VDotProdMulti Time:  4.682000000000297e-05
 
 PASSED test -- N_VLinearSumVectorArray Case 0 
-N_VLinearSumVectorArray Time:  1.060599999999634e-05
+N_VLinearSumVectorArray Time:  8.573000000011710e-06
 
 PASSED test -- N_VLinearSumVectorArray Case 1a 
-N_VLinearSumVectorArray Time:  1.289900000001065e-05
+N_VLinearSumVectorArray Time:  1.295999999995079e-05
 
 PASSED test -- N_VLinearSumVectorArray Case 1b 
-N_VLinearSumVectorArray Time:  1.308999999999338e-05
+N_VLinearSumVectorArray Time:  1.053600000000543e-05
 
 PASSED test -- N_VLinearSumVectorArray Case 1c 
-N_VLinearSumVectorArray Time:  1.417100000000726e-05
+N_VLinearSumVectorArray Time:  1.131700000001068e-05
 
 PASSED test -- N_VLinearSumVectorArray Case 2a 
-N_VLinearSumVectorArray Time:  1.277999999999002e-05
+N_VLinearSumVectorArray Time:  1.018499999994038e-05
 
 PASSED test -- N_VLinearSumVectorArray Case 2b 
-N_VLinearSumVectorArray Time:  1.292900000002262e-05
+N_VLinearSumVectorArray Time:  1.023499999996957e-05
 
 PASSED test -- N_VLinearSumVectorArray Case 2c 
-N_VLinearSumVectorArray Time:  1.404099999999242e-05
+N_VLinearSumVectorArray Time:  1.076700000002262e-05
 
 PASSED test -- N_VLinearSumVectorArray Case 3 
-N_VLinearSumVectorArray Time:  1.296000000000630e-05
+N_VLinearSumVectorArray Time:  1.005500000006432e-05
 
 PASSED test -- N_VLinearSumVectorArray Case 4a 
-N_VLinearSumVectorArray Time:  1.291900000000012e-05
+N_VLinearSumVectorArray Time:  1.165800000002548e-05
 
 PASSED test -- N_VLinearSumVectorArray Case 4b 
-N_VLinearSumVectorArray Time:  1.297000000000104e-05
+N_VLinearSumVectorArray Time:  9.715000000021234e-06
 
 PASSED test -- N_VLinearSumVectorArray Case 5a 
-N_VLinearSumVectorArray Time:  1.450199999999957e-05
+N_VLinearSumVectorArray Time:  1.121599999998057e-05
 
 PASSED test -- N_VLinearSumVectorArray Case 5b 
-N_VLinearSumVectorArray Time:  1.414099999999530e-05
+N_VLinearSumVectorArray Time:  1.127700000003173e-05
 
 PASSED test -- N_VLinearSumVectorArray Case 6a 
-N_VLinearSumVectorArray Time:  1.409099999999386e-05
+N_VLinearSumVectorArray Time:  1.133700000000015e-05
 
 PASSED test -- N_VLinearSumVectorArray Case 6b 
-N_VLinearSumVectorArray Time:  1.436199999998999e-05
+N_VLinearSumVectorArray Time:  1.077599999999013e-05
 
 PASSED test -- N_VLinearSumVectorArray Case 7 
-N_VLinearSumVectorArray Time:  1.429199999999908e-05
+N_VLinearSumVectorArray Time:  1.111600000003321e-05
 
 PASSED test -- N_VLinearSumVectorArray Case 8 
-N_VLinearSumVectorArray Time:  1.429199999999908e-05
+N_VLinearSumVectorArray Time:  1.148699999997671e-05
 
 PASSED test -- N_VLinearSumVectorArray Case 9 
-N_VLinearSumVectorArray Time:  1.505200000001539e-05
+N_VLinearSumVectorArray Time:  1.143800000003026e-05
 
 PASSED test -- N_VScaleVectorArray Case 1a 
-N_VScaleVectorArray Time:  3.775699999999937e-05
+N_VScaleVectorArray Time:  3.076600000007090e-05
 
 PASSED test -- N_VScaleVectorArray Case 1b 
-N_VScaleVectorArray Time:  4.135999999987927e-06
+N_VScaleVectorArray Time:  3.444999999935305e-06
 
 PASSED test -- N_VScaleVectorArray Case 2a 
-N_VScaleVectorArray Time:  3.588400000001379e-05
+N_VScaleVectorArray Time:  8.192000000017963e-06
 
 PASSED test -- N_VScaleVectorArray Case 2b 
-N_VScaleVectorArray Time:  3.003500000001158e-05
+N_VScaleVectorArray Time:  8.333000000027013e-06
 
 PASSED test -- N_VConstVectorArray Case 1a 
-N_VConstVectorArray Time:  2.085200000001564e-05
+N_VConstVectorArray Time:  1.687500000002728e-05
 
 PASSED test -- N_VConstVectorArray Case 1b 
-N_VConstVectorArray Time:  3.799699999998407e-05
+N_VConstVectorArray Time:  6.791000000005987e-06
 
 PASSED test -- N_VWrmsNormVectorArray Case 1a 
-N_VWrmsNormVectorArray Time:  3.887799999999220e-05
+N_VWrmsNormVectorArray Time:  3.176800000004310e-05
 
 PASSED test -- N_VWrmsNormVectorArray Case 1b 
-N_VWrmsNormVectorArray Time:  6.481799999999427e-05
+N_VWrmsNormVectorArray Time:  4.798299999997369e-05
 
 PASSED test -- N_VWrmsNormMaskVectorArray Case 1 
-N_VWrmsNormVectorArray Time:  1.502200000000342e-05
+N_VWrmsNormVectorArray Time:  1.185799999992021e-05
 
 PASSED test -- N_VWrmsNormMaskVectorArray Case 2 
-N_VWrmsNormVectorArray Time:  1.595399999999858e-04
+N_VWrmsNormVectorArray Time:  4.577900000002355e-05
 
 PASSED test -- N_VScaleAddMultiVectorArray Case 1a 
-N_VScaleAddMultiVectorArray Time:  1.123699999999728e-05
+N_VScaleAddMultiVectorArray Time:  9.873999999965299e-06
 
 PASSED test -- N_VScaleAddMultiVectorArray Case 1b 
-N_VScaleAddMultiVectorArray Time:  2.383599999999930e-05
+N_VScaleAddMultiVectorArray Time:  4.275999999969748e-06
 
 PASSED test -- N_VScaleAddMultiVectorArray Case 2a 
-N_VScaleAddMultiVectorArray Time:  1.292899999999486e-05
+N_VScaleAddMultiVectorArray Time:  1.012499999997196e-05
 
 PASSED test -- N_VScaleAddMultiVectorArray Case 2b 
-N_VScaleAddMultiVectorArray Time:  1.307000000000391e-05
+N_VScaleAddMultiVectorArray Time:  1.038600000002887e-05
 
 PASSED test -- N_VScaleAddMultiVectorArray Case 3a 
-N_VScaleAddMultiVectorArray Time:  1.448200000001010e-05
+N_VScaleAddMultiVectorArray Time:  1.119699999996282e-05
 
 PASSED test -- N_VScaleAddMultiVectorArray Case 3b 
-N_VScaleAddMultiVectorArray Time:  1.495199999998476e-05
+N_VScaleAddMultiVectorArray Time:  1.137700000009012e-05
 
 PASSED test -- N_VScaleAddMultiVectorArray Case 4a 
-N_VScaleAddMultiVectorArray Time:  3.666499999999129e-05
+N_VScaleAddMultiVectorArray Time:  2.895300000005374e-05
 
 PASSED test -- N_VScaleAddMultiVectorArray Case 4b 
-N_VScaleAddMultiVectorArray Time:  3.671500000002048e-05
+N_VScaleAddMultiVectorArray Time:  3.006500000002355e-05
 
 PASSED test -- N_VLinearCombinationVectorArray Case 1a 
-N_VLinearCombinationVectorArray Time:  2.040000000000375e-05
+N_VLinearCombinationVectorArray Time:  1.649500000000526e-05
 
 PASSED test -- N_VLinearCombinationVectorArray Case 1b 
-N_VLinearCombinationVectorArray Time:  2.601899999998825e-05
+N_VLinearCombinationVectorArray Time:  3.606000000044851e-06
 
 PASSED test -- N_VLinearCombinationVectorArray Case 2a 
-N_VLinearCombinationVectorArray Time:  7.832000000013162e-06
+N_VLinearCombinationVectorArray Time:  6.339999999993573e-06
 
 PASSED test -- N_VLinearCombinationVectorArray Case 2b 
-N_VLinearCombinationVectorArray Time:  7.661999999991620e-06
+N_VLinearCombinationVectorArray Time:  6.739999999894053e-06
 
 PASSED test -- N_VLinearCombinationVectorArray Case 3a 
-N_VLinearCombinationVectorArray Time:  2.232299999999077e-05
+N_VLinearCombinationVectorArray Time:  9.114000000032263e-06
 
 PASSED test -- N_VLinearCombinationVectorArray Case 3b 
-N_VLinearCombinationVectorArray Time:  1.196800000000109e-05
+N_VLinearCombinationVectorArray Time:  9.574000000012184e-06
 
 PASSED test -- N_VLinearCombinationVectorArray Case 4a 
-N_VLinearCombinationVectorArray Time:  3.143699999999527e-05
+N_VLinearCombinationVectorArray Time:  8.392999999995432e-06
 
 PASSED test -- N_VLinearCombinationVectorArray Case 4b 
-N_VLinearCombinationVectorArray Time:  1.477199999999623e-05
+N_VLinearCombinationVectorArray Time:  8.873000000075848e-06
 
 PASSED test -- N_VLinearCombinationVectorArray Case 5a 
-N_VLinearCombinationVectorArray Time:  3.033499999999245e-05
+N_VLinearCombinationVectorArray Time:  1.778699999999134e-05
 
 PASSED test -- N_VLinearCombinationVectorArray Case 5b 
-N_VLinearCombinationVectorArray Time:  2.200399999999214e-05
+N_VLinearCombinationVectorArray Time:  1.766700000005450e-05
 
 PASSED test -- N_VLinearCombinationVectorArray Case 6a 
-N_VLinearCombinationVectorArray Time:  3.793699999998790e-05
+N_VLinearCombinationVectorArray Time:  2.691099999996283e-05
 
 PASSED test -- N_VLinearCombinationVectorArray Case 6b 
-N_VLinearCombinationVectorArray Time:  3.489299999998030e-05
+N_VLinearCombinationVectorArray Time:  2.687000000001216e-05
 
 PASSED test -- N_VLinearCombinationVectorArray Case 6c 
-N_VLinearCombinationVectorArray Time:  4.605999999998667e-05
+N_VLinearCombinationVectorArray Time:  2.749099999999061e-05
 
 
 Testing fused and vector array operations (enabled):
 
 PASSED test -- N_VLinearCombination Case 1a 
-N_VLinearCombination Time:  4.577000000005604e-06
+N_VLinearCombination Time:  3.556000000015658e-06
 
 PASSED test -- N_VLinearCombination Case 1b 
-N_VLinearCombination Time:  4.376999999999853e-06
+N_VLinearCombination Time:  3.274999999969275e-06
 
 PASSED test -- N_VLinearCombination Case 2a 
-N_VLinearCombination Time:  5.507999999987412e-06
+N_VLinearCombination Time:  4.396000000017608e-06
 
 PASSED test -- N_VLinearCombination Case 2b 
-N_VLinearCombination Time:  5.347999999988362e-06
+N_VLinearCombination Time:  4.185999999961609e-06
 
 PASSED test -- N_VLinearCombination Case 3a 
-N_VLinearCombination Time:  1.012499999999972e-05
+N_VLinearCombination Time:  7.632000000090677e-06
 
 PASSED test -- N_VLinearCombination Case 3b 
-N_VLinearCombination Time:  1.368100000001538e-05
+N_VLinearCombination Time:  1.079599999997960e-05
 
 PASSED test -- N_VLinearCombination Case 3c 
-N_VLinearCombination Time:  1.268900000001016e-05
+N_VLinearCombination Time:  1.028499999999877e-05
 
 PASSED test -- N_VScaleAddMulti Case 1a 
-N_VScaleAddMulti Time:  5.698999999997900e-06
+N_VScaleAddMulti Time:  4.185999999961609e-06
 
 PASSED test -- N_VScaleAddMulti Case 1b 
-N_VScaleAddMulti Time:  2.664999999998918e-05
+N_VScaleAddMulti Time:  4.115999999942943e-06
 
 PASSED test -- N_VScaleAddMulti Case 2a 
-N_VScaleAddMulti Time:  3.626499999997979e-05
+N_VScaleAddMulti Time:  1.115600000001216e-05
 
 PASSED test -- N_VScaleAddMulti Case 2b 
-N_VScaleAddMulti Time:  1.230800000001642e-05
+N_VScaleAddMulti Time:  1.113699999999440e-05
 
 PASSED test -- N_VDotProdMulti Case 1 
-N_VDotProdMulti Time:  1.189799999998242e-05
+N_VDotProdMulti Time:  8.673000000070097e-06
 
 PASSED test -- N_VDotProdMulti Case 2 
-N_VDotProdMulti Time:  4.555800000000110e-05
+N_VDotProdMulti Time:  4.552800000001689e-05
 
 PASSED test -- N_VLinearSumVectorArray Case 0 
-N_VLinearSumVectorArray Time:  5.829000000012741e-06
+N_VLinearSumVectorArray Time:  4.577000000005604e-06
 
 PASSED test -- N_VLinearSumVectorArray Case 1a 
-N_VLinearSumVectorArray Time:  1.295900000000683e-05
+N_VLinearSumVectorArray Time:  1.052599999995518e-05
 
 PASSED test -- N_VLinearSumVectorArray Case 1b 
-N_VLinearSumVectorArray Time:  1.281999999999672e-05
+N_VLinearSumVectorArray Time:  1.072700000004367e-05
 
 PASSED test -- N_VLinearSumVectorArray Case 1c 
-N_VLinearSumVectorArray Time:  2.624000000001070e-05
+N_VLinearSumVectorArray Time:  1.112700000005518e-05
 
 PASSED test -- N_VLinearSumVectorArray Case 2a 
-N_VLinearSumVectorArray Time:  1.312000000000535e-05
+N_VLinearSumVectorArray Time:  1.048599999997624e-05
 
 PASSED test -- N_VLinearSumVectorArray Case 2b 
-N_VLinearSumVectorArray Time:  2.474800000001887e-05
+N_VLinearSumVectorArray Time:  1.011500000003274e-05
 
 PASSED test -- N_VLinearSumVectorArray Case 2c 
-N_VLinearSumVectorArray Time:  1.429199999999908e-05
+N_VLinearSumVectorArray Time:  1.063599999995279e-05
 
 PASSED test -- N_VLinearSumVectorArray Case 3 
-N_VLinearSumVectorArray Time:  1.304900000001497e-05
+N_VLinearSumVectorArray Time:  1.023499999996957e-05
 
 PASSED test -- N_VLinearSumVectorArray Case 4a 
-N_VLinearSumVectorArray Time:  1.299899999998577e-05
+N_VLinearSumVectorArray Time:  1.032499999997771e-05
 
 PASSED test -- N_VLinearSumVectorArray Case 4b 
-N_VLinearSumVectorArray Time:  1.259900000000203e-05
+N_VLinearSumVectorArray Time:  9.904999999976738e-06
 
 PASSED test -- N_VLinearSumVectorArray Case 5a 
-N_VLinearSumVectorArray Time:  1.404099999999242e-05
+N_VLinearSumVectorArray Time:  1.128700000008198e-05
 
 PASSED test -- N_VLinearSumVectorArray Case 5b 
-N_VLinearSumVectorArray Time:  1.394099999998955e-05
+N_VLinearSumVectorArray Time:  1.116700000003412e-05
 
 PASSED test -- N_VLinearSumVectorArray Case 6a 
-N_VLinearSumVectorArray Time:  1.644500000000382e-05
+N_VLinearSumVectorArray Time:  1.099599999998535e-05
 
 PASSED test -- N_VLinearSumVectorArray Case 6b 
-N_VLinearSumVectorArray Time:  2.307500000001128e-05
+N_VLinearSumVectorArray Time:  1.133700000000015e-05
 
 PASSED test -- N_VLinearSumVectorArray Case 7 
-N_VLinearSumVectorArray Time:  1.455200000000101e-05
+N_VLinearSumVectorArray Time:  1.095600000000641e-05
 
 PASSED test -- N_VLinearSumVectorArray Case 8 
-N_VLinearSumVectorArray Time:  1.422200000000817e-05
+N_VLinearSumVectorArray Time:  1.099700000006809e-05
 
 PASSED test -- N_VLinearSumVectorArray Case 9 
-N_VLinearSumVectorArray Time:  1.355999999999580e-05
+N_VLinearSumVectorArray Time:  1.167700000004324e-05
 
 PASSED test -- N_VScaleVectorArray Case 1a 
-N_VScaleVectorArray Time:  4.316000000004205e-06
+N_VScaleVectorArray Time:  3.564999999983165e-06
 
 PASSED test -- N_VScaleVectorArray Case 1b 
-N_VScaleVectorArray Time:  1.742699999998654e-05
+N_VScaleVectorArray Time:  3.164999999971663e-06
 
 PASSED test -- N_VScaleVectorArray Case 2a 
-N_VScaleVectorArray Time:  1.065599999999778e-05
+N_VScaleVectorArray Time:  8.122999999971015e-06
 
 PASSED test -- N_VScaleVectorArray Case 2b 
-N_VScaleVectorArray Time:  1.083600000001406e-05
+N_VScaleVectorArray Time:  8.593000000001183e-06
 
 PASSED test -- N_VConstVectorArray Case 1a 
-N_VConstVectorArray Time:  3.384999999994642e-06
+N_VConstVectorArray Time:  2.684000000030551e-06
 
 PASSED test -- N_VConstVectorArray Case 1b 
-N_VConstVectorArray Time:  8.222000000002172e-06
+N_VConstVectorArray Time:  6.740000000005075e-06
 
 PASSED test -- N_VWrmsNormVectorArray Case 1a 
-N_VWrmsNormVectorArray Time:  1.067599999998725e-05
+N_VWrmsNormVectorArray Time:  9.743999999978215e-06
 
 PASSED test -- N_VWrmsNormVectorArray Case 1b 
-N_VWrmsNormVectorArray Time:  4.829299999997705e-05
+N_VWrmsNormVectorArray Time:  5.786699999998923e-05
 
 PASSED test -- N_VWrmsNormMaskVectorArray Case 1 
-N_VWrmsNormVectorArray Time:  1.113699999999440e-05
+N_VWrmsNormVectorArray Time:  1.007500000005379e-05
 
 PASSED test -- N_VWrmsNormMaskVectorArray Case 2 
-N_VWrmsNormVectorArray Time:  3.988999999998688e-05
+N_VWrmsNormVectorArray Time:  5.695599999999690e-05
 
 PASSED test -- N_VScaleAddMultiVectorArray Case 1a 
-N_VScaleAddMultiVectorArray Time:  6.248999999985960e-06
+N_VScaleAddMultiVectorArray Time:  4.656999999963496e-06
 
 PASSED test -- N_VScaleAddMultiVectorArray Case 1b 
-N_VScaleAddMultiVectorArray Time:  1.300900000000826e-05
+N_VScaleAddMultiVectorArray Time:  4.255999999980276e-06
 
 PASSED test -- N_VScaleAddMultiVectorArray Case 2a 
-N_VScaleAddMultiVectorArray Time:  1.463200000001441e-05
+N_VScaleAddMultiVectorArray Time:  1.147700000003748e-05
 
 PASSED test -- N_VScaleAddMultiVectorArray Case 2b 
-N_VScaleAddMultiVectorArray Time:  1.509299999999381e-05
+N_VScaleAddMultiVectorArray Time:  1.130699999996043e-05
 
 PASSED test -- N_VScaleAddMultiVectorArray Case 3a 
-N_VScaleAddMultiVectorArray Time:  1.480300000000767e-05
+N_VScaleAddMultiVectorArray Time:  2.476700000009213e-05
 
 PASSED test -- N_VScaleAddMultiVectorArray Case 3b 
-N_VScaleAddMultiVectorArray Time:  1.477299999999571e-05
+N_VScaleAddMultiVectorArray Time:  1.168699999998246e-05
 
 PASSED test -- N_VScaleAddMultiVectorArray Case 4a 
-N_VScaleAddMultiVectorArray Time:  4.609899999999389e-05
+N_VScaleAddMultiVectorArray Time:  8.303500000006458e-05
 
 PASSED test -- N_VScaleAddMultiVectorArray Case 4b 
-N_VScaleAddMultiVectorArray Time:  4.166299999999734e-05
+N_VScaleAddMultiVectorArray Time:  3.299000000001051e-05
 
 PASSED test -- N_VLinearCombinationVectorArray Case 1a 
-N_VLinearCombinationVectorArray Time:  5.167999999999839e-06
+N_VLinearCombinationVectorArray Time:  3.855999999968773e-06
 
 PASSED test -- N_VLinearCombinationVectorArray Case 1b 
-N_VLinearCombinationVectorArray Time:  4.326999999998415e-06
+N_VLinearCombinationVectorArray Time:  3.365999999949132e-06
 
 PASSED test -- N_VLinearCombinationVectorArray Case 2a 
-N_VLinearCombinationVectorArray Time:  5.839000000007477e-06
+N_VLinearCombinationVectorArray Time:  4.186000000072632e-06
 
 PASSED test -- N_VLinearCombinationVectorArray Case 2b 
-N_VLinearCombinationVectorArray Time:  1.558299999998569e-05
+N_VLinearCombinationVectorArray Time:  4.206000000062105e-06
 
 PASSED test -- N_VLinearCombinationVectorArray Case 3a 
-N_VLinearCombinationVectorArray Time:  2.128199999998359e-05
+N_VLinearCombinationVectorArray Time:  1.069600000003224e-05
 
 PASSED test -- N_VLinearCombinationVectorArray Case 3b 
-N_VLinearCombinationVectorArray Time:  1.367099999999288e-05
+N_VLinearCombinationVectorArray Time:  1.058600000003462e-05
 
 PASSED test -- N_VLinearCombinationVectorArray Case 4a 
-N_VLinearCombinationVectorArray Time:  3.213899999998659e-05
+N_VLinearCombinationVectorArray Time:  8.852999999975353e-06
 
 PASSED test -- N_VLinearCombinationVectorArray Case 4b 
-N_VLinearCombinationVectorArray Time:  1.149699999999920e-05
+N_VLinearCombinationVectorArray Time:  8.783000000067709e-06
 
 PASSED test -- N_VLinearCombinationVectorArray Case 5a 
-N_VLinearCombinationVectorArray Time:  1.557299999999096e-05
+N_VLinearCombinationVectorArray Time:  1.260899999999676e-05
 
 PASSED test -- N_VLinearCombinationVectorArray Case 5b 
-N_VLinearCombinationVectorArray Time:  2.599000000000351e-05
+N_VLinearCombinationVectorArray Time:  1.153800000008864e-05
 
 PASSED test -- N_VLinearCombinationVectorArray Case 6a 
-N_VLinearCombinationVectorArray Time:  2.889300000000206e-05
+N_VLinearCombinationVectorArray Time:  2.263400000002136e-05
 
 PASSED test -- N_VLinearCombinationVectorArray Case 6b 
-N_VLinearCombinationVectorArray Time:  3.851799999998740e-05
+N_VLinearCombinationVectorArray Time:  3.044499999993455e-05
 
 PASSED test -- N_VLinearCombinationVectorArray Case 6c 
-N_VLinearCombinationVectorArray Time:  3.806700000000274e-05
+N_VLinearCombinationVectorArray Time:  3.048599999999624e-05
 
 
 Testing local reduction operations:
 
 PASSED test -- N_VDotProdLocal
-N_VDotProdLocal Time:  6.159000000005577e-06
+N_VDotProdLocal Time:  4.676999999952969e-06
 
 PASSED test -- N_VMaxNormLocal
-N_VMaxNormLocal Time:  1.285000000000869e-05
+N_VMaxNormLocal Time:  2.975000000016159e-06
 
 PASSED test -- N_VMinLocal
-N_VMinLocal Time:  3.525000000004219e-06
+N_VMinLocal Time:  2.754000000049217e-06
 
 PASSED test -- N_VL1NormLocal
-N_VL1NormLocal Time:  6.059000000002701e-06
+N_VL1NormLocal Time:  4.577000000005604e-06
 
 PASSED test -- N_VWSqrSumLocal
-N_VWL2NormLocal Time:  5.879000000014178e-06
+N_VWL2NormLocal Time:  4.477000000058240e-06
 
 PASSED test -- N_VWSqrSumMaskLocal
-N_VWSqrSumMaskLocal Time:  6.387599999999050e-05
+N_VWSqrSumMaskLocal Time:  4.777000000011355e-06
 
 PASSED test -- N_VInvTestLocal Case 1
-N_VInvTestLocal Time:  1.312000000000535e-05
+N_VInvTestLocal Time:  4.545999999994166e-06
 
 PASSED test -- N_VInvTestLocal Case 2
-N_VInvTestLocal Time:  4.776999999983600e-06
+N_VInvTestLocal Time:  3.664999999930529e-06
 
 PASSED test -- N_VConstrMaskLocal Case 1 
-N_VConstrMaskLocal Time:  1.012500000002747e-05
+N_VConstrMaskLocal Time:  8.071999999970103e-06
 
 PASSED test -- N_VConstrMaskLocal Case 2 
-N_VConstrMaskLocal Time:  8.883999999986791e-06
+N_VConstrMaskLocal Time:  7.521000000010325e-06
 
 PASSED test -- N_VMinQuotientLocal Case 1 
-N_VMinQuotientLocal Time:  7.621000000013201e-06
+N_VMinQuotientLocal Time:  6.239999999935186e-06
 
 PASSED test -- N_VMinQuotientLocal Case 2 
-N_VMinQuotientLocal Time:  4.401600000000783e-05
+N_VMinQuotientLocal Time:  2.804000000078410e-06
 
 
 Testing local fused reduction operations:
 
 PASSED test -- N_VDotProdMultiLocal Case 1 
-N_VDotProdMultiLocal Time:  4.400599999998533e-05
+N_VDotProdMultiLocal Time:  3.369100000005787e-05
 
 PASSED test -- N_VDotProdMultiLocal Case 2 
-N_VDotProdMultiLocal Time:  6.476699999999336e-05
+N_VDotProdMultiLocal Time:  1.186799999997046e-05
 
 PASSED test -- N_VDotProdMultiAllReduce Case 1 
-N_VDotProdMultiLocal Time:  5.889000000008915e-06
+N_VDotProdMultiLocal Time:  4.506000000015220e-06
 
 PASSED test -- N_VDotProdMultiAllReduce Case 1 
-N_VDotProdMultiAllReduce Time:  4.109199999999258e-05
+N_VDotProdMultiAllReduce Time:  4.064100000000792e-05
 
 PASSED test -- N_VDotProdMultiLocal Case 2 
-N_VDotProdMultiLocal Time:  1.422100000000870e-05
+N_VDotProdMultiLocal Time:  1.181800000005229e-05
 
 PASSED test -- N_VDotProdMultiAllReduce Case 2 
-N_VDotProdMultiAllReduce Time:  1.108969999999987e-04
+N_VDotProdMultiAllReduce Time:  5.944000000002170e-05
 
 
 Testing XBraid interface operations:
 
 PASSED test -- N_VBufSize
-N_VBufSize Time:  5.148699999998896e-05
+N_VBufSize Time:  2.150200000006208e-05
 
 PASSED test -- N_VBufPack
-N_VBufPack Time:  6.759200000000520e-05
+N_VBufPack Time:  1.467200000004887e-05
 
 PASSED test -- N_VBufUnpack
-N_VBufUnpack Time:  6.453700000000340e-05
+N_VBufUnpack Time:  1.059599999997385e-05
 
 SUCCESS: NVector module passed all tests 
 

@@ -6,5 +6,4 @@
      PASSED test -- SUNMatScaleAdd 
      PASSED test -- SUNMatScaleAddI 
      PASSED test -- SUNMatMatvec 
-     PASSED test -- SUNMatSpace 
  SUCCESS: all unit tests passed

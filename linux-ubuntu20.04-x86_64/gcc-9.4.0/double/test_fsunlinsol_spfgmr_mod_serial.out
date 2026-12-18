@@ -5,7 +5,6 @@
      PASSED test -- FSUNLinSolSetPreconditioner 
      PASSED test -- FSUNLinSolSetScalingVectors 
      PASSED test -- FSUNLinSolInitialize 
-     PASSED test -- FSUNLinSolSpace, lenrw = 30902 leniw = 204
  SUCCESS: FSUNLinSol_SPFGMR module, initialization tests passed
  
      PASSED test -- FSUNLinSolSetup 
